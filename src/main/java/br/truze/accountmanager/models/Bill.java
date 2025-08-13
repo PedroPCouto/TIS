@@ -29,9 +29,7 @@ public class Bill {
 
     private Boolean is_unique;
 
-    private int value_full;
-
-    private int value_cents;
+    private BigDecimal value_full;
 
     @JsonIgnore
     @ManyToOne(targetEntity = Client.class)
